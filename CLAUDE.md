@@ -14,7 +14,7 @@ in `thunderbird-desktop-metrics-and-reports`.
 ## Decisions (made 2026-12-10)
 
 - The repository lives in the `thunderbird` organization. It was private
-  until 2026-12-23, when it became public (issue #6).
+  until 2026-12-23, when it became public (issue #8).
 - Do not commit personal email addresses. Use `nemo@thundermail.com`,
   `mailbox@example.com`, `external@example.com`, and addresses on the
   catch-all domain `glamrocnamecheap.com`, for example `catchalltest@` and

@@ -224,7 +224,7 @@ browser.tabs.create({url: browser.runtime.getURL("libs/managesieve.ui/accounts.h
 ## Open questions
 
 - Does the add-on save and activate a script on Thundermail through this path?
-  Record the result with the tests in issue #2.
+  Record the result with the tests in issue #7.
 - Does a newer prebuilt bridge fix the signature problem? The release v1.0.1
   of 2026-08-02 was not tested.
 - Nobody reported these problems in the `remsrc/sieve` or

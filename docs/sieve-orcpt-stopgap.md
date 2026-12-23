@@ -316,7 +316,7 @@ script works on that version. Then repeat tests 1 to 7 of the test plan above on
 the local server. Then go on to level 3, the final test.
 
 Level 3: a dedicated test account on Thundermail production. Do not use a
-subscriber account. Issue #2 holds the same steps as a checklist.
+subscriber account. Issue #7 holds the same steps as a checklist.
 
 1. Make sure that the account has a catch-all domain, one alias, and one `+tag`
    address.
