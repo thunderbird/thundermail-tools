@@ -1,0 +1,26 @@
+diff --git a/libs/libManageSieve/SieveAbstractClient.mjs b/libs/libManageSieve/SieveAbstractClient.mjs
+index 14821ce..9c1ad6b 100644
+--- a/libs/libManageSieve/SieveAbstractClient.mjs
++++ b/libs/libManageSieve/SieveAbstractClient.mjs
+@@ -486,7 +486,7 @@ class SieveAbstractClient {
+   constructor(logger) {
+     this.logger = logger;
+ 
+-    this.security = TLS_SECURITY_EXPLICIT;
++    this.security = TLS_SECURITY_NONE; // LOCAL PATCH: TLS is done by socat
+     this.secured = false;
+ 
+     this.host = null;
+diff --git a/libs/libManageSieve/SieveClient.mjs b/libs/libManageSieve/SieveClient.mjs
+index f3c6bbe..cd78c18 100644
+--- a/libs/libManageSieve/SieveClient.mjs
++++ b/libs/libManageSieve/SieveClient.mjs
+@@ -65,7 +65,7 @@ class SieveNativeClient extends SieveAbstractClient {
+ 
+     this.host = url.getHost();
+     this.port = url.getPort();
+-    this.security = TLS_SECURITY_EXPLICIT;
++    this.security = 0; // LOCAL PATCH: TLS_SECURITY_NONE, TLS is done by socat
+     this.closing = false;
+     this.alive = false;
+     this.transportError = null;
